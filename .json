@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/v/:token/:filename",
+      "destination": "/api/get-file?token=:token&filename=:filename"
+    }
+  ]
+}
