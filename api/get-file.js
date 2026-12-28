@@ -17,7 +17,7 @@ export default function handler(req, res) {
                     userAgent.includes('edge');
 
   if (isBrowser && !userAgent.includes('roblox')) {
-    return res.status(403).send('no stealing bradar');
+    return res.status(403).send('error 404');
   }
 
   // 從根目錄讀取您的 .rbxmx 檔案
