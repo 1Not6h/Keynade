@@ -7,7 +7,7 @@ export default function handler(req, res) {
 
   // 自訂您的網址密碼（可修改 cFm8YOZsD）
   if (token !== '1Not6h') {
-    return res.status(403).send('no stealing bradar');
+    return res.status(403).send('hello bro ');
   }
 
   // 阻擋一般瀏覽器直接打開
